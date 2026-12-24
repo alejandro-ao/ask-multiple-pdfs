@@ -1,6 +1,7 @@
 # MultiPDF Chat App
 
 > You can find the tutorial for this project on [YouTube](https://youtu.be/dXxQ0LR-3Hg).
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/alejandro-ao/ask-multiple-pdfs)
 
 ## Introduction
 ------------
